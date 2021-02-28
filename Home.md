@@ -8,7 +8,7 @@
 
 2. [Санников Владислав](https://github.com/NataliaDemyanova/Best-prices/wiki/Санников-Владислав)
 
-3. Демьянова Наталья
+3. [Демьянова Наталья](https://github.com/NataliaDemyanova/Best-prices/wiki/Демьянова-Наталья)
 
 # Задачи
 
