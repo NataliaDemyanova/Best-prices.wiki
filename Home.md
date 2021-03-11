@@ -18,7 +18,7 @@
 
 ## Интерфейс
 
-![](https://sun9-64.userapi.com/impg/mXuUKgx8ZUqZYJOoXgq8zJ-Av9RHt0Y9rOoDXg/VUFJZPx21ZU.jpg?size=417x656&quality=96&sign=1e2c6378cb7276c4d2ce71d2bb467fb5&type=album)
+![](https://sun9-63.userapi.com/impg/u6RIrVHPEQ9Pr-k0JbukWDt_54SzObdbGWxDxQ/X_cVxSIFsGE.jpg?size=417x656&quality=96&sign=c058c18750ec7a8d15bd5045c23dba0f&type=album)
 
 ## Команда проекта:
 
