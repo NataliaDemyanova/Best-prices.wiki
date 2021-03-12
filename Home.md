@@ -18,7 +18,10 @@
 
 ## Интерфейс
 
-![](https://sun9-63.userapi.com/impg/u6RIrVHPEQ9Pr-k0JbukWDt_54SzObdbGWxDxQ/X_cVxSIFsGE.jpg?size=417x656&quality=96&sign=c058c18750ec7a8d15bd5045c23dba0f&type=album)
+![](https://sun9-4.userapi.com/impg/N1lUJSzenGrBODFnO3aoplfAD9jYVN17di5wtg/dojACVorQkw.jpg?size=417x656&quality=96&sign=3d8056dac2e8d2f91a51424eddf5a5cc&type=album)
+![](https://sun9-32.userapi.com/impg/lZakJEnUzeeBhsuhRPVrRiUm3RTenk7pH5a7WA/d6o8X_ztX3o.jpg?size=417x656&quality=96&sign=e45948115b30ff87c818df6a18f374b9&type=album)
+![](https://sun9-30.userapi.com/impg/sTw0cUt5MLKxh9NQYIDtR-Xq0hmZa9ifvBySYg/V3PmeOlhXPM.jpg?size=724x461&quality=96&sign=36d9b5d004b42299394b194239762940&type=album)
+
 
 ## Команда проекта:
 
