@@ -70,7 +70,8 @@
 [Документация](https://vk.com/doc346196251_599423273?hash=f1ed9474e9703ff7b8&dl=8d7519217f456ee6b9)
 
 ## Структура репозитория
-![](https://drive.google.com/file/d/1PaTXoDIWxxY9xHmvIbt4mkCgFy1aSnDS/view)
+Каждый разработчик данного проекта скидывает свои работы в свои ветки. Для Влада это ветка VladSannikovBestPrice, а для Наташи и Ани это ветка Master. В этих ветках располагаются элементы, которые необходимо проверить тестировщику. Тестирование проходит, когда разработчики заливают коды для проверки в ветку Master. И уже проверенные элементы отправляются в ветку Main.
+![](https://github.com/NataliaDemyanova/Best-prices/blob/VladSannikovBestPrice/zxczx.png)
 
 [UseCase диаграмма](https://github.com/NataliaDemyanova/Best-prices/blob/main/Untitled%20Diagram.png)
 
