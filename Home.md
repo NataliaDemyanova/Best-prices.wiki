@@ -73,7 +73,7 @@
 Каждый разработчик данного проекта скидывает свои работы в свои ветки. Для Влада это ветка VladSannikovBestPrice, а для Наташи и Ани это ветка Master. В этих ветках располагаются элементы, которые необходимо проверить тестировщику. Тестирование проходит, когда разработчики заливают коды для проверки в ветку Master. И уже проверенные элементы отправляются в ветку Main.
 ![](https://github.com/NataliaDemyanova/Best-prices/blob/VladSannikovBestPrice/zxczx.png)
 
-## UseCase диаграмма.
+## UseCase диаграмма
 
 ![](https://github.com/NataliaDemyanova/Best-prices/blob/VladSannikovBestPrice/usecasedio.jpg)
 
