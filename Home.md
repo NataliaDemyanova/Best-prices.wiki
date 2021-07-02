@@ -79,3 +79,5 @@
 
 ![](https://github.com/NataliaDemyanova/Best-prices/blob/VladSannikovBestPrice/usecasedio.jpg)
 
+##
+![](https://github.com/NataliaDemyanova/Best-prices/blob/VladSannikovBestPrice/Diagramma_klassov.drawio)
