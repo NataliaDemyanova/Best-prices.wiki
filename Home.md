@@ -80,4 +80,4 @@
 ![](https://github.com/NataliaDemyanova/Best-prices/blob/VladSannikovBestPrice/usecasedio.jpg)
 
 ##
-![](https://github.com/NataliaDemyanova/Best-prices/blob/VladSannikovBestPrice/Diagramma_klassov.drawio)
+![](https://github.com/NataliaDemyanova/Best-prices/blob/Anna&Natasha/Diagramma_klassov.drawio)
