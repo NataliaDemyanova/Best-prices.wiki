@@ -81,3 +81,6 @@
 
 ## Диаграмма Классов 
 ![](https://github.com/NataliaDemyanova/Best-prices/blob/VladSannikovBestPrice/Диаграмма_классов.png)
+
+## Блок схема клиентской части
+![](https://github.com/NataliaDemyanova/Best-prices/blob/VladSannikovBestPrice/fdd.png)
